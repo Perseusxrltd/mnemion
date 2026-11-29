@@ -82,16 +82,16 @@
       "url": "https://github.com/Perseusxrltd/mnemion/actions/runs/46147275760"
     },
     {
-      "id": 46186910015,
+      "id": 46240222786,
       "attempt": 1,
       "workflow": "website-release.yml",
       "branch": "main",
-      "source_commit": "522eff540fa7aef1af56672c08c02ae4b4e9d00a",
+      "source_commit": "77ca77a34e91772d9c3349af3ed04325ba76a880",
       "status": "completed",
       "conclusion": "success",
-      "updated_at": "2026-11-28T20:32:35Z",
-      "url": "https://github.com/Perseusxrltd/mnemion/actions/runs/46186910015"
+      "updated_at": "2026-11-29T07:56:12Z",
+      "url": "https://github.com/Perseusxrltd/mnemion/actions/runs/46240222786"
     }
   ],
-  "observed_at": "2026-11-28T20:33:07+00:00"
+  "observed_at": "2026-11-29T07:56:46+00:00"
 }
