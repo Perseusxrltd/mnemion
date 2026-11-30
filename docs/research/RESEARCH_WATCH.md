@@ -1,6 +1,6 @@
 # Scientific papers and memory-tool watch
 
-Automatically checked **2026-11-23T19:13:01+00:00**. These are public metadata
+Automatically checked **2026-11-30T20:12:27+00:00**. These are public metadata
 candidates, not reviewed recommendations, benchmark results or Mnemion features.
 No model calls, purchases, account creation or dependency upgrades occur.
 
@@ -13,17 +13,21 @@ research interpretation, Jev assessment and required adoption measurements.
 
 | Source | Latest fetch | Last successful fetch | Retained candidates |
 | --- | --- | --- | --- |
-| arXiv agent-memory papers | OK | 2026-11-23T19:13:01+00:00 | 50 |
-| Crossref recent memory research | OK | 2026-11-23T19:13:01+00:00 | 3 |
-| MemPalace/mempalace | OK | 2026-11-23T19:13:01+00:00 | 6 |
-| mem0ai/mem0 | OK | 2026-11-23T19:13:01+00:00 | 5 |
-| vectorize-io/hindsight | OK | 2026-11-23T19:13:01+00:00 | 10 |
-| getzep/graphiti | OK | 2026-11-23T19:13:01+00:00 | 6 |
-| letta-ai/letta-code | OK | 2026-11-23T19:13:01+00:00 | 28 |
-| TypeSafe AI Jev model documentation | OK | 2026-11-23T19:13:01+00:00 | 2 |
+| arXiv agent-memory papers | OK | 2026-11-30T20:12:27+00:00 | 50 |
+| Crossref recent memory research | OK | 2026-11-30T20:12:27+00:00 | 3 |
+| MemPalace/mempalace | OK | 2026-11-30T20:12:27+00:00 | 6 |
+| mem0ai/mem0 | OK | 2026-11-30T20:12:27+00:00 | 5 |
+| vectorize-io/hindsight | OK | 2026-11-30T20:12:27+00:00 | 11 |
+| getzep/graphiti | OK | 2026-11-30T20:12:27+00:00 | 9 |
+| letta-ai/letta-code | OK | 2026-11-30T20:12:27+00:00 | 33 |
+| TypeSafe AI Jev model documentation | OK | 2026-11-30T20:12:27+00:00 | 2 |
 
 ## arXiv agent-memory papers
 
+- [Ask, Forget, Repair: What Provenance-Gated Agent Memory Costs Across Six Language Models](https://arxiv.org/abs/2611.36401) — 2026-11-26; paper; unreviewed.
+- [TIMA: Test-Time Internalization for Agentic Memory](https://arxiv.org/abs/2611.35707) — 2026-11-26; paper; unreviewed.
+- [When Does a Memory Descendant Need Repair? Structural Lineage vs\. Stale State in Persistent Agent Memory](https://arxiv.org/abs/2611.35443) — 2026-11-26; paper; unreviewed.
+- [Leto: Utility-Centric Agent Memory](https://arxiv.org/abs/2611.33005) — 2026-11-24; paper; unreviewed.
 - [MemFolder: Structure-Guided Memory Folding for Efficient Agent Memory Management](https://arxiv.org/abs/2611.26427) — 2026-11-19; paper; unreviewed.
 - [Resolution as Attention for Efficient Agent Memory Perception](https://arxiv.org/abs/2611.24422) — 2026-11-18; paper; unreviewed.
 - [Twists and Turns: A Graph-Based Benchmark and Framework for Long-Term Memory in Exploration Tasks](https://arxiv.org/abs/2611.06414) — 2026-11-04; paper; unreviewed.
@@ -70,10 +74,6 @@ research interpretation, Jev assessment and required adoption measurements.
 - [MemoryTax: The Bitter Lesson of Agent Memory](https://arxiv.org/abs/2610.29823) — 2026-10-21; paper; unreviewed.
 - [Uni-Mem: Learning a Long-Horizon Agentic Memory Manager with Unified Online Policy Optimization](https://arxiv.org/abs/2610.29671) — 2026-10-21; paper; unreviewed.
 - [MOSAIC: An Omni-Modal Benchmark for Long-Term Memory and Cross-Modal Reasoning in Conversational Agents](https://arxiv.org/abs/2610.29249) — 2026-10-21; paper; unreviewed.
-- [Combining Long-Term Memory and LLMs Comes at a High Cost: From Prompt Injection to Persistent Compromise](https://arxiv.org/abs/2610.28810) — 2026-10-20; paper; unreviewed.
-- [SAFE-Mem: Secure Agentic Memory with Fine-Grained Authority and Governance-Aware Retrieval](https://arxiv.org/abs/2610.22959) — 2026-10-16; paper; unreviewed.
-- [Memory as Code: Declarative Retrieval over Codified Long-Term Memory](https://arxiv.org/abs/2610.27700) — 2026-10-20; paper; unreviewed.
-- [HABIT-Bench: Evaluating Habit Induction from Longitudinal Weak Evidence in Agent Memory](https://arxiv.org/abs/2610.24520) — 2026-10-17; paper; unreviewed.
 
 ## Crossref recent memory research
 
@@ -100,6 +100,7 @@ research interpretation, Jev assessment and required adoption measurements.
 
 ## vectorize-io/hindsight
 
+- [v1\.3\.0](https://github.com/vectorize-io/hindsight/releases/tag/v1.3.0) — 2026-11-24; release; unreviewed.
 - [v1\.2\.3](https://github.com/vectorize-io/hindsight/releases/tag/v1.2.3) — 2026-11-19; release; unreviewed.
 - [v1\.2\.2](https://github.com/vectorize-io/hindsight/releases/tag/v1.2.2) — 2026-11-19; release; unreviewed.
 - [v1\.2\.1](https://github.com/vectorize-io/hindsight/releases/tag/v1.2.1) — 2026-11-10; release; unreviewed.
@@ -113,6 +114,9 @@ research interpretation, Jev assessment and required adoption measurements.
 
 ## getzep/graphiti
 
+- [mcp-v1\.1\.5 - Group isolation for MCP tools](https://github.com/getzep/graphiti/releases/tag/mcp-v1.1.5) — 2026-11-24; release; unreviewed.
+- [v0\.32\.1 - Relate driver, concurrent ingestion, group isolation, and Kuzu removal](https://github.com/getzep/graphiti/releases/tag/v0.32.1) — 2026-11-24; release; unreviewed.
+- [mcp-v1\.1\.4 - Group isolation for MCP tools](https://github.com/getzep/graphiti/releases/tag/mcp-v1.1.4) — 2026-11-23; release; unreviewed.
 - [v0\.31\.2 - update certifi to mitigate eMudhra compromise](https://github.com/getzep/graphiti/releases/tag/v0.31.2) — 2026-10-20; release; unreviewed.
 - [v0\.31\.1](https://github.com/getzep/graphiti/releases/tag/v0.31.1) — 2026-10-15; release; unreviewed.
 - [v0\.31\.0 - gpt-6-luna as the default OpenAI model](https://github.com/getzep/graphiti/releases/tag/v0.31.0) — 2026-10-14; release; unreviewed.
@@ -122,6 +126,11 @@ research interpretation, Jev assessment and required adoption measurements.
 
 ## letta-ai/letta-code
 
+- [Release v0\.34\.76](https://github.com/letta-ai/letta-code/releases/tag/v0.34.76) — 2026-11-30; release; unreviewed.
+- [Release v0\.34\.75](https://github.com/letta-ai/letta-code/releases/tag/v0.34.75) — 2026-11-30; release; unreviewed.
+- [Release v0\.34\.74](https://github.com/letta-ai/letta-code/releases/tag/v0.34.74) — 2026-11-30; release; unreviewed.
+- [Release v0\.34\.73](https://github.com/letta-ai/letta-code/releases/tag/v0.34.73) — 2026-11-29; release; unreviewed.
+- [Release v0\.34\.72](https://github.com/letta-ai/letta-code/releases/tag/v0.34.72) — 2026-11-27; release; unreviewed.
 - [Release v0\.34\.70](https://github.com/letta-ai/letta-code/releases/tag/v0.34.70) — 2026-11-23; release; unreviewed.
 - [Release v0\.34\.69](https://github.com/letta-ai/letta-code/releases/tag/v0.34.69) — 2026-11-22; release; unreviewed.
 - [Release v0\.34\.68](https://github.com/letta-ai/letta-code/releases/tag/v0.34.68) — 2026-11-21; release; unreviewed.
