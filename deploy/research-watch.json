@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-11-30T20:12:27+00:00",
+  "checked_at": "2026-12-07T20:44:10+00:00",
   "model_calls": 0,
   "dependency_changes": 0,
   "maximum_retained_per_source": 50,
@@ -10,11 +10,95 @@
       "name": "arXiv agent-memory papers",
       "kind": "arxiv",
       "url": "https://export.arxiv.org/api/query?search_query=%28ti%3A%22agent+memory%22+OR+ti%3A%22long-term+memory%22+OR+ti%3A%22memory+consolidation%22%29+AND+%28cat%3Acs.AI+OR+cat%3Acs.CL+OR+cat%3Acs.LG%29&start=0&max_results=25&sortBy=submittedDate&sortOrder=descending",
-      "attempted_at": "2026-11-30T20:12:27+00:00",
+      "attempted_at": "2026-12-07T20:44:10+00:00",
       "status": "ok",
-      "last_success_at": "2026-11-30T20:12:27+00:00",
-      "content_sha256": "abd6416dfd3f5fe06d2a755365108b71a66248c16f562ecaa024a192fe2a52c4",
+      "last_success_at": "2026-12-07T20:44:10+00:00",
+      "content_sha256": "fe1d07099602c016b2dd19f72b25f5b35f50c6a9b948a73757f9489121a2030e",
       "items": [
+        {
+          "id": "arxiv:2612.05645",
+          "title": "E2Mem: Learning to Evolve Agentic Memory Efficiently via Reasoning within Semantic Boundaries",
+          "url": "https://arxiv.org/abs/2612.05645",
+          "published": "2026-12-03T13:07:41+00:00",
+          "updated": "2026-12-03T13:07:41+00:00",
+          "revision": "v1",
+          "kind": "paper",
+          "reviewed": false,
+          "discovered_at": "2026-12-07T20:44:10+00:00",
+          "last_seen_at": "2026-12-07T20:44:10+00:00"
+        },
+        {
+          "id": "arxiv:2612.04978",
+          "title": "Agent Memory Scaling Laws for Verified Trainium Kernel Generation",
+          "url": "https://arxiv.org/abs/2612.04978",
+          "published": "2026-12-03T04:48:21+00:00",
+          "updated": "2026-12-03T04:48:21+00:00",
+          "revision": "v1",
+          "kind": "paper",
+          "reviewed": false,
+          "discovered_at": "2026-12-07T20:44:10+00:00",
+          "last_seen_at": "2026-12-07T20:44:10+00:00"
+        },
+        {
+          "id": "arxiv:2612.04831",
+          "title": "LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI Agents",
+          "url": "https://arxiv.org/abs/2612.04831",
+          "published": "2026-12-03T02:11:19+00:00",
+          "updated": "2026-12-03T02:11:19+00:00",
+          "revision": "v1",
+          "kind": "paper",
+          "reviewed": false,
+          "discovered_at": "2026-12-07T20:44:10+00:00",
+          "last_seen_at": "2026-12-07T20:44:10+00:00"
+        },
+        {
+          "id": "arxiv:2612.01503",
+          "title": "DC-Bench: Does Agent Memory Keep What Decisions Depend On?",
+          "url": "https://arxiv.org/abs/2612.01503",
+          "published": "2026-12-01T10:42:36+00:00",
+          "updated": "2026-12-01T10:42:36+00:00",
+          "revision": "v1",
+          "kind": "paper",
+          "reviewed": false,
+          "discovered_at": "2026-12-07T20:44:10+00:00",
+          "last_seen_at": "2026-12-07T20:44:10+00:00"
+        },
+        {
+          "id": "arxiv:2611.41580",
+          "title": "OmniMemBench: Towards Scalable Evaluation of Long-Term Omni-Modal Agent Memory",
+          "url": "https://arxiv.org/abs/2611.41580",
+          "published": "2026-11-30T16:38:12+00:00",
+          "updated": "2026-11-30T16:38:12+00:00",
+          "revision": "v1",
+          "kind": "paper",
+          "reviewed": false,
+          "discovered_at": "2026-12-07T20:44:10+00:00",
+          "last_seen_at": "2026-12-07T20:44:10+00:00"
+        },
+        {
+          "id": "arxiv:2611.41223",
+          "title": "Towards Trustworthy AI Agents through Ontologies, Knowledge Graphs and Agent Memory Management. A Joint Statement from the Olympia AI Data Infrastructure Summit 2026",
+          "url": "https://arxiv.org/abs/2611.41223",
+          "published": "2026-11-30T14:00:20+00:00",
+          "updated": "2026-11-30T14:00:20+00:00",
+          "revision": "v1",
+          "kind": "paper",
+          "reviewed": false,
+          "discovered_at": "2026-12-07T20:44:10+00:00",
+          "last_seen_at": "2026-12-07T20:44:10+00:00"
+        },
+        {
+          "id": "arxiv:2611.40323",
+          "title": "When Does Query Expansion Help Agent Memory? A Multi-Seed Study of Selective Expansion and Gate Reliability",
+          "url": "https://arxiv.org/abs/2611.40323",
+          "published": "2026-11-30T03:03:01+00:00",
+          "updated": "2026-11-30T03:03:01+00:00",
+          "revision": "v1",
+          "kind": "paper",
+          "reviewed": false,
+          "discovered_at": "2026-12-07T20:44:10+00:00",
+          "last_seen_at": "2026-12-07T20:44:10+00:00"
+        },
         {
           "id": "arxiv:2611.36401",
           "title": "Ask, Forget, Repair: What Provenance-Gated Agent Memory Costs Across Six Language Models",
@@ -25,7 +109,7 @@
           "kind": "paper",
           "reviewed": false,
           "discovered_at": "2026-11-30T20:12:27+00:00",
-          "last_seen_at": "2026-11-30T20:12:27+00:00"
+          "last_seen_at": "2026-12-07T20:44:10+00:00"
         },
         {
           "id": "arxiv:2611.35707",
@@ -37,7 +121,7 @@
           "kind": "paper",
           "reviewed": false,
           "discovered_at": "2026-11-30T20:12:27+00:00",
-          "last_seen_at": "2026-11-30T20:12:27+00:00"
+          "last_seen_at": "2026-12-07T20:44:10+00:00"
         },
         {
           "id": "arxiv:2611.35443",
@@ -49,7 +133,7 @@
           "kind": "paper",
           "reviewed": false,
           "discovered_at": "2026-11-30T20:12:27+00:00",
-          "last_seen_at": "2026-11-30T20:12:27+00:00"
+          "last_seen_at": "2026-12-07T20:44:10+00:00"
         },
         {
           "id": "arxiv:2611.33005",
@@ -61,7 +145,7 @@
           "kind": "paper",
           "reviewed": false,
           "discovered_at": "2026-11-30T20:12:27+00:00",
-          "last_seen_at": "2026-11-30T20:12:27+00:00"
+          "last_seen_at": "2026-12-07T20:44:10+00:00"
         },
         {
           "id": "arxiv:2611.26427",
@@ -73,7 +157,7 @@
           "kind": "paper",
           "reviewed": false,
           "discovered_at": "2026-11-23T19:13:01+00:00",
-          "last_seen_at": "2026-11-30T20:12:27+00:00"
+          "last_seen_at": "2026-12-07T20:44:10+00:00"
         },
         {
           "id": "arxiv:2611.24422",
@@ -85,7 +169,7 @@
           "kind": "paper",
           "reviewed": false,
           "discovered_at": "2026-11-23T19:13:01+00:00",
-          "last_seen_at": "2026-11-30T20:12:27+00:00"
+          "last_seen_at": "2026-12-07T20:44:10+00:00"
         },
         {
           "id": "arxiv:2611.06414",
@@ -109,7 +193,7 @@
           "kind": "paper",
           "reviewed": false,
           "discovered_at": "2026-11-23T19:13:01+00:00",
-          "last_seen_at": "2026-11-30T20:12:27+00:00"
+          "last_seen_at": "2026-12-07T20:44:10+00:00"
         },
         {
           "id": "arxiv:2611.21478",
@@ -121,7 +205,7 @@
           "kind": "paper",
           "reviewed": false,
           "discovered_at": "2026-11-23T19:13:01+00:00",
-          "last_seen_at": "2026-11-30T20:12:27+00:00"
+          "last_seen_at": "2026-12-07T20:44:10+00:00"
         },
         {
           "id": "arxiv:2611.22102",
@@ -133,7 +217,7 @@
           "kind": "paper",
           "reviewed": false,
           "discovered_at": "2026-11-23T19:13:01+00:00",
-          "last_seen_at": "2026-11-30T20:12:27+00:00"
+          "last_seen_at": "2026-12-07T20:44:10+00:00"
         },
         {
           "id": "arxiv:2611.21998",
@@ -145,7 +229,7 @@
           "kind": "paper",
           "reviewed": false,
           "discovered_at": "2026-11-23T19:13:01+00:00",
-          "last_seen_at": "2026-11-30T20:12:27+00:00"
+          "last_seen_at": "2026-12-07T20:44:10+00:00"
         },
         {
           "id": "arxiv:2611.21019",
@@ -157,7 +241,7 @@
           "kind": "paper",
           "reviewed": false,
           "discovered_at": "2026-11-23T19:13:01+00:00",
-          "last_seen_at": "2026-11-30T20:12:27+00:00"
+          "last_seen_at": "2026-12-07T20:44:10+00:00"
         },
         {
           "id": "arxiv:2611.20759",
@@ -169,7 +253,7 @@
           "kind": "paper",
           "reviewed": false,
           "discovered_at": "2026-11-23T19:13:01+00:00",
-          "last_seen_at": "2026-11-30T20:12:27+00:00"
+          "last_seen_at": "2026-12-07T20:44:10+00:00"
         },
         {
           "id": "arxiv:2611.20144",
@@ -181,7 +265,7 @@
           "kind": "paper",
           "reviewed": false,
           "discovered_at": "2026-11-23T19:13:01+00:00",
-          "last_seen_at": "2026-11-30T20:12:27+00:00"
+          "last_seen_at": "2026-12-07T20:44:10+00:00"
         },
         {
           "id": "arxiv:2611.19752",
@@ -193,7 +277,7 @@
           "kind": "paper",
           "reviewed": false,
           "discovered_at": "2026-11-23T19:13:01+00:00",
-          "last_seen_at": "2026-11-30T20:12:27+00:00"
+          "last_seen_at": "2026-12-07T20:44:10+00:00"
         },
         {
           "id": "arxiv:2611.15315",
@@ -205,7 +289,7 @@
           "kind": "paper",
           "reviewed": false,
           "discovered_at": "2026-11-16T16:58:41+00:00",
-          "last_seen_at": "2026-11-30T20:12:27+00:00"
+          "last_seen_at": "2026-12-07T20:44:10+00:00"
         },
         {
           "id": "arxiv:2611.17068",
@@ -217,7 +301,7 @@
           "kind": "paper",
           "reviewed": false,
           "discovered_at": "2026-11-16T16:58:41+00:00",
-          "last_seen_at": "2026-11-30T20:12:27+00:00"
+          "last_seen_at": "2026-12-07T20:44:10+00:00"
         },
         {
           "id": "arxiv:2611.14009",
@@ -229,7 +313,7 @@
           "kind": "paper",
           "reviewed": false,
           "discovered_at": "2026-11-16T16:58:41+00:00",
-          "last_seen_at": "2026-11-30T20:12:27+00:00"
+          "last_seen_at": "2026-12-07T20:44:10+00:00"
         },
         {
           "id": "arxiv:2611.15729",
@@ -241,7 +325,7 @@
           "kind": "paper",
           "reviewed": false,
           "discovered_at": "2026-11-16T16:58:41+00:00",
-          "last_seen_at": "2026-11-30T20:12:27+00:00"
+          "last_seen_at": "2026-12-07T20:44:10+00:00"
         },
         {
           "id": "arxiv:2611.13426",
@@ -530,90 +614,6 @@
           "reviewed": false,
           "discovered_at": "2026-11-02T17:02:21+00:00",
           "last_seen_at": "2026-11-02T17:02:21+00:00"
-        },
-        {
-          "id": "arxiv:2610.32752",
-          "title": "ActionRAG: Evidence-Refining Graph Diffusion for Long-Term Memory in LLM Agents",
-          "url": "https://arxiv.org/abs/2610.32752",
-          "published": "2026-10-23T14:59:37+00:00",
-          "updated": "2026-10-23T14:59:37+00:00",
-          "revision": "v1",
-          "kind": "paper",
-          "reviewed": false,
-          "discovered_at": "2026-10-26T14:15:12+00:00",
-          "last_seen_at": "2026-11-02T17:02:21+00:00"
-        },
-        {
-          "id": "arxiv:2610.30755",
-          "title": "Is Complex Agentic Memory Always Needed? Naive RAG Is Stronger Than We Thought",
-          "url": "https://arxiv.org/abs/2610.30755",
-          "published": "2026-10-22T05:23:16+00:00",
-          "updated": "2026-10-22T05:23:16+00:00",
-          "revision": "v1",
-          "kind": "paper",
-          "reviewed": false,
-          "discovered_at": "2026-10-26T14:15:12+00:00",
-          "last_seen_at": "2026-11-02T17:02:21+00:00"
-        },
-        {
-          "id": "arxiv:2610.30698",
-          "title": "Governance-State Corruption in Long-Term Memory for LLM Agents: A Cross-Model Stress Test",
-          "url": "https://arxiv.org/abs/2610.30698",
-          "published": "2026-10-22T04:13:09+00:00",
-          "updated": "2026-10-22T04:13:09+00:00",
-          "revision": "v1",
-          "kind": "paper",
-          "reviewed": false,
-          "discovered_at": "2026-10-26T14:15:12+00:00",
-          "last_seen_at": "2026-11-02T17:02:21+00:00"
-        },
-        {
-          "id": "arxiv:2610.30485",
-          "title": "Why Bother Me Again? Benchmarking Personal Agent Memory for Interaction Preferences",
-          "url": "https://arxiv.org/abs/2610.30485",
-          "published": "2026-10-21T22:08:49+00:00",
-          "updated": "2026-10-21T22:08:49+00:00",
-          "revision": "v1",
-          "kind": "paper",
-          "reviewed": false,
-          "discovered_at": "2026-10-26T14:15:12+00:00",
-          "last_seen_at": "2026-11-02T17:02:21+00:00"
-        },
-        {
-          "id": "arxiv:2610.29823",
-          "title": "MemoryTax: The Bitter Lesson of Agent Memory",
-          "url": "https://arxiv.org/abs/2610.29823",
-          "published": "2026-10-21T14:46:27+00:00",
-          "updated": "2026-10-21T14:46:27+00:00",
-          "revision": "v1",
-          "kind": "paper",
-          "reviewed": false,
-          "discovered_at": "2026-10-26T14:15:12+00:00",
-          "last_seen_at": "2026-11-02T17:02:21+00:00"
-        },
-        {
-          "id": "arxiv:2610.29671",
-          "title": "Uni-Mem: Learning a Long-Horizon Agentic Memory Manager with Unified Online Policy Optimization",
-          "url": "https://arxiv.org/abs/2610.29671",
-          "published": "2026-10-21T12:48:10+00:00",
-          "updated": "2026-10-21T12:48:10+00:00",
-          "revision": "v1",
-          "kind": "paper",
-          "reviewed": false,
-          "discovered_at": "2026-10-26T14:15:12+00:00",
-          "last_seen_at": "2026-11-02T17:02:21+00:00"
-        },
-        {
-          "id": "arxiv:2610.29249",
-          "title": "MOSAIC: An Omni-Modal Benchmark for Long-Term Memory and Cross-Modal Reasoning in Conversational Agents",
-          "url": "https://arxiv.org/abs/2610.29249",
-          "published": "2026-10-21T05:55:20+00:00",
-          "updated": "2026-10-21T05:55:20+00:00",
-          "revision": "v1",
-          "kind": "paper",
-          "reviewed": false,
-          "discovered_at": "2026-10-26T14:15:12+00:00",
-          "last_seen_at": "2026-11-02T17:02:21+00:00"
         }
       ]
     },
@@ -621,12 +621,24 @@
       "id": "crossref",
       "name": "Crossref recent memory research",
       "kind": "crossref",
-      "url": "https://api.crossref.org/works?query=large+language+model+agent+memory&filter=from-pub-date%3A2026-10-01%2Cuntil-pub-date%3A2026-11-30&rows=25&sort=relevance&order=desc",
-      "attempted_at": "2026-11-30T20:12:27+00:00",
+      "url": "https://api.crossref.org/works?query=large+language+model+agent+memory&filter=from-pub-date%3A2026-10-08%2Cuntil-pub-date%3A2026-12-07&rows=25&sort=relevance&order=desc",
+      "attempted_at": "2026-12-07T20:44:10+00:00",
       "status": "ok",
-      "last_success_at": "2026-11-30T20:12:27+00:00",
-      "content_sha256": "b005d0cbf42144e3675491a73cf33dc975be920b6039b08bd8fed3417eae3100",
+      "last_success_at": "2026-12-07T20:44:10+00:00",
+      "content_sha256": "211fa42e1ef2c304763c73bd7581ca1eebd2014623d55c7b50f399478d124a4f",
       "items": [
+        {
+          "id": "doi:10.1016/j.ijmedinf.2026.106727",
+          "title": "ProMem-agent: Procedural memory-augmented large language model agents for clinical trajectory reasoning",
+          "url": "https://doi.org/10.1016/j.ijmedinf.2026.106727",
+          "published": "2026-12-01T00:00:00+00:00",
+          "updated": "2026-12-01T00:00:00+00:00",
+          "revision": "",
+          "kind": "paper",
+          "reviewed": false,
+          "discovered_at": "2026-12-07T20:44:10+00:00",
+          "last_seen_at": "2026-12-07T20:44:10+00:00"
+        },
         {
           "id": "doi:10.66977/xsci.2611.001b",
           "title": "Jacobian-Causal Memory Control for Persistent Memory in Language Model Systems",
@@ -637,7 +649,7 @@
           "kind": "paper",
           "reviewed": false,
           "discovered_at": "2026-11-16T16:58:41+00:00",
-          "last_seen_at": "2026-11-30T20:12:27+00:00"
+          "last_seen_at": "2026-12-07T20:44:10+00:00"
         },
         {
           "id": "doi:10.20944/preprints202609.2725.v1",
@@ -671,10 +683,10 @@
       "kind": "github",
       "repository": "MemPalace/mempalace",
       "url": "https://api.github.com/repos/MemPalace/mempalace/releases?per_page=5",
-      "attempted_at": "2026-11-30T20:12:27+00:00",
+      "attempted_at": "2026-12-07T20:44:10+00:00",
       "status": "ok",
-      "last_success_at": "2026-11-30T20:12:27+00:00",
-      "content_sha256": "ffad646ab7129469923d9c899522c8429a1b7036e86501414d719b1cafcc5b87",
+      "last_success_at": "2026-12-07T20:44:10+00:00",
+      "content_sha256": "3e9e2f76707b1d6238402e43f383348ffae5e2f1bd7ef657f27d21694cd298e4",
       "items": [
         {
           "id": "github:MemPalace/mempalace:442773523",
@@ -686,7 +698,7 @@
           "kind": "release",
           "reviewed": false,
           "discovered_at": "2026-11-16T16:58:41+00:00",
-          "last_seen_at": "2026-11-30T20:12:27+00:00"
+          "last_seen_at": "2026-12-07T20:44:10+00:00"
         },
         {
           "id": "github:MemPalace/mempalace:412364916",
@@ -698,7 +710,7 @@
           "kind": "release",
           "reviewed": false,
           "discovered_at": "2026-10-20T11:52:00+00:00",
-          "last_seen_at": "2026-11-30T20:12:27+00:00"
+          "last_seen_at": "2026-12-07T20:44:10+00:00"
         },
         {
           "id": "github:MemPalace/mempalace:389558132",
@@ -710,7 +722,7 @@
           "kind": "release",
           "reviewed": false,
           "discovered_at": "2026-10-20T11:52:00+00:00",
-          "last_seen_at": "2026-11-30T20:12:27+00:00"
+          "last_seen_at": "2026-12-07T20:44:10+00:00"
         },
         {
           "id": "github:MemPalace/mempalace:379667687",
@@ -722,7 +734,7 @@
           "kind": "release",
           "reviewed": false,
           "discovered_at": "2026-10-20T11:52:00+00:00",
-          "last_seen_at": "2026-11-30T20:12:27+00:00"
+          "last_seen_at": "2026-12-07T20:44:10+00:00"
         },
         {
           "id": "github:MemPalace/mempalace:375326073",
@@ -734,7 +746,7 @@
           "kind": "release",
           "reviewed": false,
           "discovered_at": "2026-10-20T11:52:00+00:00",
-          "last_seen_at": "2026-11-30T20:12:27+00:00"
+          "last_seen_at": "2026-12-07T20:44:10+00:00"
         },
         {
           "id": "github:MemPalace/mempalace:370734887",
@@ -756,9 +768,9 @@
       "kind": "github",
       "repository": "mem0ai/mem0",
       "url": "https://api.github.com/repos/mem0ai/mem0/releases?per_page=5",
-      "attempted_at": "2026-11-30T20:12:27+00:00",
+      "attempted_at": "2026-12-07T20:44:10+00:00",
       "status": "ok",
-      "last_success_at": "2026-11-30T20:12:27+00:00",
+      "last_success_at": "2026-12-07T20:44:10+00:00",
       "content_sha256": "f0e0fd3db034c2d409be437e2af6ed7e34a809e84104aeb40a04a0e1d14d1677",
       "items": [
         {
@@ -771,7 +783,7 @@
           "kind": "release",
           "reviewed": false,
           "discovered_at": "2026-10-20T11:52:00+00:00",
-          "last_seen_at": "2026-11-30T20:12:27+00:00"
+          "last_seen_at": "2026-12-07T20:44:10+00:00"
         },
         {
           "id": "github:mem0ai/mem0:396803659",
@@ -783,7 +795,7 @@
           "kind": "release",
           "reviewed": false,
           "discovered_at": "2026-10-20T11:52:00+00:00",
-          "last_seen_at": "2026-11-30T20:12:27+00:00"
+          "last_seen_at": "2026-12-07T20:44:10+00:00"
         },
         {
           "id": "github:mem0ai/mem0:394978108",
@@ -795,7 +807,7 @@
           "kind": "release",
           "reviewed": false,
           "discovered_at": "2026-10-20T11:52:00+00:00",
-          "last_seen_at": "2026-11-30T20:12:27+00:00"
+          "last_seen_at": "2026-12-07T20:44:10+00:00"
         },
         {
           "id": "github:mem0ai/mem0:394973234",
@@ -807,7 +819,7 @@
           "kind": "release",
           "reviewed": false,
           "discovered_at": "2026-10-20T11:52:00+00:00",
-          "last_seen_at": "2026-11-30T20:12:27+00:00"
+          "last_seen_at": "2026-12-07T20:44:10+00:00"
         },
         {
           "id": "github:mem0ai/mem0:394971771",
@@ -819,7 +831,7 @@
           "kind": "release",
           "reviewed": false,
           "discovered_at": "2026-10-20T11:52:00+00:00",
-          "last_seen_at": "2026-11-30T20:12:27+00:00"
+          "last_seen_at": "2026-12-07T20:44:10+00:00"
         }
       ]
     },
@@ -829,8 +841,8 @@
       "kind": "github",
       "repository": "vectorize-io/hindsight",
       "url": "https://api.github.com/repos/vectorize-io/hindsight/releases?per_page=5",
-      "attempted_at": "2026-11-30T20:12:27+00:00",
-      "status": "ok",
+      "attempted_at": "2026-12-07T20:44:10+00:00",
+      "status": "unavailable",
       "last_success_at": "2026-11-30T20:12:27+00:00",
       "content_sha256": "59236388767bddcadb3b7a44780a693c7b7def5525c994d091029945571da01e",
       "items": [
@@ -966,7 +978,8 @@
           "discovered_at": "2026-10-20T11:52:00+00:00",
           "last_seen_at": "2026-10-20T12:10:17+00:00"
         }
-      ]
+      ],
+      "error": "HTTP 301"
     },
     {
       "id": "github:getzep/graphiti",
@@ -974,9 +987,9 @@
       "kind": "github",
       "repository": "getzep/graphiti",
       "url": "https://api.github.com/repos/getzep/graphiti/releases?per_page=5",
-      "attempted_at": "2026-11-30T20:12:27+00:00",
+      "attempted_at": "2026-12-07T20:44:10+00:00",
       "status": "ok",
-      "last_success_at": "2026-11-30T20:12:27+00:00",
+      "last_success_at": "2026-12-07T20:44:10+00:00",
       "content_sha256": "013fc142e02ee16ddc9d1fcca593a423121e2c86ff44bfd303b20621506be5b6",
       "items": [
         {
@@ -989,7 +1002,7 @@
           "kind": "release",
           "reviewed": false,
           "discovered_at": "2026-11-30T20:12:27+00:00",
-          "last_seen_at": "2026-11-30T20:12:27+00:00"
+          "last_seen_at": "2026-12-07T20:44:10+00:00"
         },
         {
           "id": "github:getzep/graphiti:457034124",
@@ -1001,7 +1014,7 @@
           "kind": "release",
           "reviewed": false,
           "discovered_at": "2026-11-30T20:12:27+00:00",
-          "last_seen_at": "2026-11-30T20:12:27+00:00"
+          "last_seen_at": "2026-12-07T20:44:10+00:00"
         },
         {
           "id": "github:getzep/graphiti:456023628",
@@ -1013,7 +1026,7 @@
           "kind": "release",
           "reviewed": false,
           "discovered_at": "2026-11-30T20:12:27+00:00",
-          "last_seen_at": "2026-11-30T20:12:27+00:00"
+          "last_seen_at": "2026-12-07T20:44:10+00:00"
         },
         {
           "id": "github:getzep/graphiti:418673171",
@@ -1025,7 +1038,7 @@
           "kind": "release",
           "reviewed": false,
           "discovered_at": "2026-10-26T14:15:12+00:00",
-          "last_seen_at": "2026-11-30T20:12:27+00:00"
+          "last_seen_at": "2026-12-07T20:44:10+00:00"
         },
         {
           "id": "github:getzep/graphiti:413946034",
@@ -1037,7 +1050,7 @@
           "kind": "release",
           "reviewed": false,
           "discovered_at": "2026-10-20T11:52:00+00:00",
-          "last_seen_at": "2026-11-30T20:12:27+00:00"
+          "last_seen_at": "2026-12-07T20:44:10+00:00"
         },
         {
           "id": "github:getzep/graphiti:413284809",
@@ -1095,11 +1108,71 @@
       "kind": "github",
       "repository": "letta-ai/letta-code",
       "url": "https://api.github.com/repos/letta-ai/letta-code/releases?per_page=5",
-      "attempted_at": "2026-11-30T20:12:27+00:00",
+      "attempted_at": "2026-12-07T20:44:10+00:00",
       "status": "ok",
-      "last_success_at": "2026-11-30T20:12:27+00:00",
-      "content_sha256": "37030c09f89888618a64017b84244c88b9d4947ee19125e774007b401d6e8fa0",
+      "last_success_at": "2026-12-07T20:44:10+00:00",
+      "content_sha256": "68a2147bc21c4c28bb92c9727cc1ddfad7bd58514cc4cfefb9829e61014dd821",
       "items": [
+        {
+          "id": "github:letta-ai/letta-code:472836872",
+          "title": "Release v0.34.94",
+          "url": "https://github.com/letta-ai/letta-code/releases/tag/v0.34.94",
+          "published": "2026-12-07T20:18:33+00:00",
+          "updated": "2026-12-07T20:18:33+00:00",
+          "revision": "v0.34.94",
+          "kind": "release",
+          "reviewed": false,
+          "discovered_at": "2026-12-07T20:44:10+00:00",
+          "last_seen_at": "2026-12-07T20:44:10+00:00"
+        },
+        {
+          "id": "github:letta-ai/letta-code:471048561",
+          "title": "Release v0.34.93",
+          "url": "https://github.com/letta-ai/letta-code/releases/tag/v0.34.93",
+          "published": "2026-12-06T09:18:11+00:00",
+          "updated": "2026-12-06T09:18:11+00:00",
+          "revision": "v0.34.93",
+          "kind": "release",
+          "reviewed": false,
+          "discovered_at": "2026-12-07T20:44:10+00:00",
+          "last_seen_at": "2026-12-07T20:44:10+00:00"
+        },
+        {
+          "id": "github:letta-ai/letta-code:470994951",
+          "title": "Release v0.34.92",
+          "url": "https://github.com/letta-ai/letta-code/releases/tag/v0.34.92",
+          "published": "2026-12-06T07:42:57+00:00",
+          "updated": "2026-12-06T07:42:57+00:00",
+          "revision": "v0.34.92",
+          "kind": "release",
+          "reviewed": false,
+          "discovered_at": "2026-12-07T20:44:10+00:00",
+          "last_seen_at": "2026-12-07T20:44:10+00:00"
+        },
+        {
+          "id": "github:letta-ai/letta-code:470765108",
+          "title": "Release v0.34.91",
+          "url": "https://github.com/letta-ai/letta-code/releases/tag/v0.34.91",
+          "published": "2026-12-06T00:20:26+00:00",
+          "updated": "2026-12-06T00:20:26+00:00",
+          "revision": "v0.34.91",
+          "kind": "release",
+          "reviewed": false,
+          "discovered_at": "2026-12-07T20:44:10+00:00",
+          "last_seen_at": "2026-12-07T20:44:10+00:00"
+        },
+        {
+          "id": "github:letta-ai/letta-code:469903614",
+          "title": "Release v0.34.90",
+          "url": "https://github.com/letta-ai/letta-code/releases/tag/v0.34.90",
+          "published": "2026-12-05T01:00:41+00:00",
+          "updated": "2026-12-05T01:00:41+00:00",
+          "revision": "v0.34.90",
+          "kind": "release",
+          "reviewed": false,
+          "discovered_at": "2026-12-07T20:44:10+00:00",
+          "last_seen_at": "2026-12-07T20:44:10+00:00"
+        },
         {
           "id": "github:letta-ai/letta-code:463095614",
           "title": "Release v0.34.76",
@@ -1503,10 +1576,10 @@
       "name": "TypeSafe AI Jev model documentation",
       "kind": "jev",
       "url": "https://docs.typesafe.ai/models.md",
-      "attempted_at": "2026-11-30T20:12:27+00:00",
+      "attempted_at": "2026-12-07T20:44:10+00:00",
       "status": "ok",
-      "last_success_at": "2026-11-30T20:12:27+00:00",
-      "content_sha256": "09ff62cff4c56b2d4d1827541e2af06f1d15c21f0ef8879dd488e72a373b34ca",
+      "last_success_at": "2026-12-07T20:44:10+00:00",
+      "content_sha256": "fc7d72bc5dd2572db3d3eef7e3684f03ccae210c935def80df909f5de10a07bd",
       "items": [
         {
           "id": "typesafe:jev-1.13.0",
@@ -1518,7 +1591,7 @@
           "kind": "model documentation",
           "reviewed": false,
           "discovered_at": "2026-10-20T11:52:00+00:00",
-          "last_seen_at": "2026-11-30T20:12:27+00:00"
+          "last_seen_at": "2026-12-07T20:44:10+00:00"
         },
         {
           "id": "typesafe:jev-1.14.0",
@@ -1530,7 +1603,7 @@
           "kind": "model documentation",
           "reviewed": false,
           "discovered_at": "2026-10-20T11:52:00+00:00",
-          "last_seen_at": "2026-11-30T20:12:27+00:00"
+          "last_seen_at": "2026-12-07T20:44:10+00:00"
         }
       ]
     }
