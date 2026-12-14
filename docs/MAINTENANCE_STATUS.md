@@ -1,6 +1,6 @@
 # Automated maintenance status
 
-Observed: 2026-12-14T21:27:17+00:00. Updated by repository events and the scheduled status workflow.
+Observed: 2026-12-14T22:00:33+00:00. Updated by repository events and the scheduled status workflow.
 
 Published release: [v4.46.65](https://github.com/Perseusxrltd/mnemion/releases/tag/v4.46.65). [Release evidence](RELEASE_STATUS.md) · [Full requirements](PRODUCT_REQUIREMENTS.md).
 
@@ -23,25 +23,11 @@ This inventory reports GitHub state; issue closure does not prove that an entire
 
 | Workflow | Branch | State | Evidence |
 | --- | --- | --- | --- |
-| ci\.yml | codex/mnemion-review-20261214 | queued | [Run 49396842386](https://github.com/Perseusxrltd/mnemion/actions/runs/49396842386) |
+| ci\.yml | codex/mnemion-review-20261214 | failure | [Run 49396842386](https://github.com/Perseusxrltd/mnemion/actions/runs/49396842386) |
 | database-cache\.yml | main | failure | [Run 49389876437](https://github.com/Perseusxrltd/mnemion/actions/runs/49389876437) |
 | website-release\.yml | main | success | [Run 49314218879](https://github.com/Perseusxrltd/mnemion/actions/runs/49314218879) |
 
-## Active jobs
-
-[Run 49396842386](https://github.com/Perseusxrltd/mnemion/actions/runs/49396842386): 3/12 jobs completed; 3 succeeded.
-
-- studio: in\_progress — Run npm --prefix studio/electron test.
-- supervision \(macos-26\): queued.
-- legacy: in\_progress — Run uv run --no-sync python -m pytest tests -q --cov=mnemion --cov-config=deploy/legacy\.coveragerc --cov-report=term-missing.
-- supervision \(macos-15-intel\): queued.
-- service \(3\.13\): in\_progress — Run uv run --no-sync python -m pytest service\_tests -q --cov=mnemion --cov-config=deploy/service\.coveragerc --cov-report=term-missing --cov-fail-under=75.
-- container \(ubuntu-22\.04\): in\_progress — Build the actual deployment image with its documentation.
-- container \(ubuntu-22\.04-arm\): in\_progress — Build the actual deployment image with its documentation.
-- service \(3\.14\): in\_progress — Run uv run --no-sync python -m pytest service\_tests -q --cov=mnemion --cov-config=deploy/service\.coveragerc --cov-report=term-missing --cov-fail-under=75.
-- service \(3\.12\): in\_progress — Run uv run --no-sync python -m pytest service\_tests -q --cov=mnemion --cov-config=deploy/service\.coveragerc --cov-report=term-missing --cov-fail-under=75.
-
-
 ## Unsuccessful jobs
 
+- [Run 49396842386](https://github.com/Perseusxrltd/mnemion/actions/runs/49396842386): supervision \(macos-26\) (cancelled). No unsuccessful step was reported. No runner was assigned and no steps were reported.
 - [Run 49389876437](https://github.com/Perseusxrltd/mnemion/actions/runs/49389876437): database / Database / macos / arm64 (cancelled). No unsuccessful step was reported. No runner was assigned and no steps were reported.
