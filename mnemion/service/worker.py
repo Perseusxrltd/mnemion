@@ -153,8 +153,10 @@ class Worker:
                 self._finish(conn, job, "cancelled")
                 return False
             conn.execute(
-                "DELETE FROM mnemion.embeddings WHERE revision_id=%s AND generation_id=%s",
-                (job["revision_id"], job["generation_id"]),
+                # Match the leading columns of embeddings_pkey even under row policies.
+                """DELETE FROM mnemion.embeddings
+                   WHERE tenant_id=%s AND space_id=%s AND revision_id=%s AND generation_id=%s""",
+                (job["tenant_id"], job["space_id"], job["revision_id"], job["generation_id"]),
             )
             for index, chunk in enumerate(chunks):
                 if not 0 <= chunk.start < chunk.end <= len(row["content"]):
