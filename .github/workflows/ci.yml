@@ -44,7 +44,7 @@ jobs:
   service:
     needs: scope
     if: needs.scope.outputs.runtime == 'true'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     strategy:
       fail-fast: false
       matrix:

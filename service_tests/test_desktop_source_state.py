@@ -155,7 +155,10 @@ from pathlib import Path
 from types import SimpleNamespace
 from mnemion import desktop_sources as source
 def allocate(*args):
+    # Write every page so lazy zero allocation counts toward measured RSS on macOS.
     buffer = bytearray(160 * 1024 * 1024)
+    for offset in range(0, len(buffer), 4096):
+        buffer[offset] = 1
     time.sleep(8)
     return {"unexpected_completion": len(buffer)}
 source.perform = allocate
