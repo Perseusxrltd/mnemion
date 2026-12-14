@@ -71,23 +71,23 @@
   ],
   "runs": [
     {
-      "id": 49395855985,
+      "id": 49396842386,
       "attempt": 1,
       "workflow": "ci.yml",
       "branch": "codex/mnemion-review-20261214",
-      "source_commit": "2021fd4d789448734a07bc27d320ff06165dc3fa",
+      "source_commit": "d24bfaea6041426bfbc20d8746808da81fb96fbd",
       "status": "queued",
       "conclusion": null,
-      "updated_at": "2026-12-14T21:21:58Z",
-      "url": "https://github.com/Perseusxrltd/mnemion/actions/runs/49395855985",
+      "updated_at": "2026-12-14T21:26:34Z",
+      "url": "https://github.com/Perseusxrltd/mnemion/actions/runs/49396842386",
       "job_details_schema": 2,
       "job_progress": {
         "total": 12,
-        "completed": 2,
-        "succeeded": 2,
+        "completed": 1,
+        "succeeded": 1,
         "active": [
           {
-            "id": 152032359741,
+            "id": 152035672900,
             "name": "studio",
             "status": "in_progress",
             "runner_assigned": true,
@@ -96,7 +96,23 @@
             ]
           },
           {
-            "id": 152032512983,
+            "id": 152035673782,
+            "name": "lint",
+            "status": "in_progress",
+            "runner_assigned": true,
+            "steps": [
+              "Run python -m pip install uv==0.12.24"
+            ]
+          },
+          {
+            "id": 152035820573,
+            "name": "supervision (macos-26)",
+            "status": "queued",
+            "runner_assigned": false,
+            "steps": []
+          },
+          {
+            "id": 152035820593,
             "name": "legacy",
             "status": "in_progress",
             "runner_assigned": true,
@@ -105,39 +121,23 @@
             ]
           },
           {
-            "id": 152032513002,
-            "name": "supervision (macos-26)",
+            "id": 152035820620,
+            "name": "supervision (macos-15-intel)",
             "status": "queued",
             "runner_assigned": false,
             "steps": []
           },
           {
-            "id": 152032513030,
-            "name": "container (ubuntu-22.04-arm)",
+            "id": 152035820683,
+            "name": "service (3.13)",
             "status": "in_progress",
             "runner_assigned": true,
             "steps": [
-              "Build the actual deployment image with its documentation"
+              "Initialize containers"
             ]
           },
           {
-            "id": 152032513113,
-            "name": "dependency-audit",
-            "status": "in_progress",
-            "runner_assigned": true,
-            "steps": []
-          },
-          {
-            "id": 152032513125,
-            "name": "supervision (macos-15-intel)",
-            "status": "in_progress",
-            "runner_assigned": true,
-            "steps": [
-              "Set up job"
-            ]
-          },
-          {
-            "id": 152032513128,
+            "id": 152035820694,
             "name": "container (ubuntu-22.04)",
             "status": "in_progress",
             "runner_assigned": true,
@@ -146,7 +146,16 @@
             ]
           },
           {
-            "id": 152032513195,
+            "id": 152035820705,
+            "name": "container (ubuntu-22.04-arm)",
+            "status": "in_progress",
+            "runner_assigned": true,
+            "steps": [
+              "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803"
+            ]
+          },
+          {
+            "id": 152035820712,
             "name": "service (3.14)",
             "status": "in_progress",
             "runner_assigned": true,
@@ -155,17 +164,17 @@
             ]
           },
           {
-            "id": 152032513264,
-            "name": "service (3.12)",
+            "id": 152035820725,
+            "name": "dependency-audit",
             "status": "in_progress",
             "runner_assigned": true,
             "steps": [
-              "Initialize containers"
+              "Run uvx pip-audit --path .venv/lib/python3.12/site-packages"
             ]
           },
           {
-            "id": 152032513316,
-            "name": "service (3.13)",
+            "id": 152035820849,
+            "name": "service (3.12)",
             "status": "in_progress",
             "runner_assigned": true,
             "steps": [
@@ -216,5 +225,5 @@
       "url": "https://github.com/Perseusxrltd/mnemion/actions/runs/49314218879"
     }
   ],
-  "observed_at": "2026-12-14T21:22:16+00:00"
+  "observed_at": "2026-12-14T21:26:43+00:00"
 }

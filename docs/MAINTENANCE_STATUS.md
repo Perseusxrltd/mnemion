@@ -1,6 +1,6 @@
 # Automated maintenance status
 
-Observed: 2026-12-14T21:22:16+00:00. Updated by repository events and the scheduled status workflow.
+Observed: 2026-12-14T21:26:43+00:00. Updated by repository events and the scheduled status workflow.
 
 Published release: [v4.46.65](https://github.com/Perseusxrltd/mnemion/releases/tag/v4.46.65). [Release evidence](RELEASE_STATUS.md) · [Full requirements](PRODUCT_REQUIREMENTS.md).
 
@@ -23,24 +23,25 @@ This inventory reports GitHub state; issue closure does not prove that an entire
 
 | Workflow | Branch | State | Evidence |
 | --- | --- | --- | --- |
-| ci\.yml | codex/mnemion-review-20261214 | queued | [Run 49395855985](https://github.com/Perseusxrltd/mnemion/actions/runs/49395855985) |
+| ci\.yml | codex/mnemion-review-20261214 | queued | [Run 49396842386](https://github.com/Perseusxrltd/mnemion/actions/runs/49396842386) |
 | database-cache\.yml | main | failure | [Run 49389876437](https://github.com/Perseusxrltd/mnemion/actions/runs/49389876437) |
 | website-release\.yml | main | success | [Run 49314218879](https://github.com/Perseusxrltd/mnemion/actions/runs/49314218879) |
 
 ## Active jobs
 
-[Run 49395855985](https://github.com/Perseusxrltd/mnemion/actions/runs/49395855985): 2/12 jobs completed; 2 succeeded.
+[Run 49396842386](https://github.com/Perseusxrltd/mnemion/actions/runs/49396842386): 1/12 jobs completed; 1 succeeded.
 
 - studio: in\_progress — Run python deploy/bundle\_studio\.py.
-- legacy: in\_progress — Run uv run --no-sync python -m pytest tests -q --cov=mnemion --cov-config=deploy/legacy\.coveragerc --cov-report=term-missing.
+- lint: in\_progress — Run python -m pip install uv==0\.12\.24.
 - supervision \(macos-26\): queued.
-- container \(ubuntu-22\.04-arm\): in\_progress — Build the actual deployment image with its documentation.
-- dependency-audit: in\_progress.
-- supervision \(macos-15-intel\): in\_progress — Set up job.
-- container \(ubuntu-22\.04\): in\_progress — Build the actual deployment image with its documentation.
-- service \(3\.14\): in\_progress — Initialize containers.
-- service \(3\.12\): in\_progress — Initialize containers.
+- legacy: in\_progress — Run uv run --no-sync python -m pytest tests -q --cov=mnemion --cov-config=deploy/legacy\.coveragerc --cov-report=term-missing.
+- supervision \(macos-15-intel\): queued.
 - service \(3\.13\): in\_progress — Initialize containers.
+- container \(ubuntu-22\.04\): in\_progress — Build the actual deployment image with its documentation.
+- container \(ubuntu-22\.04-arm\): in\_progress — Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803.
+- service \(3\.14\): in\_progress — Initialize containers.
+- dependency-audit: in\_progress — Run uvx pip-audit --path \.venv/lib/python3\.12/site-packages.
+- service \(3\.12\): in\_progress — Initialize containers.
 
 
 ## Unsuccessful jobs
