@@ -124,5 +124,9 @@
   "desktopName": "com.perseusxr.mnemion-studio.desktop",
   "dependencies": {
     "electron-updater": "6.8.9"
+  },
+  "overrides": {
+    "tar": "8.1.8",
+    "node-gyp": "13.2.0"
   }
 }
