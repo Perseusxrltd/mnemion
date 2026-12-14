@@ -71,6 +71,112 @@
   ],
   "runs": [
     {
+      "id": 49395855985,
+      "attempt": 1,
+      "workflow": "ci.yml",
+      "branch": "codex/mnemion-review-20261214",
+      "source_commit": "2021fd4d789448734a07bc27d320ff06165dc3fa",
+      "status": "queued",
+      "conclusion": null,
+      "updated_at": "2026-12-14T21:21:58Z",
+      "url": "https://github.com/Perseusxrltd/mnemion/actions/runs/49395855985",
+      "job_details_schema": 2,
+      "job_progress": {
+        "total": 12,
+        "completed": 2,
+        "succeeded": 2,
+        "active": [
+          {
+            "id": 152032359741,
+            "name": "studio",
+            "status": "in_progress",
+            "runner_assigned": true,
+            "steps": [
+              "Run python deploy/bundle_studio.py"
+            ]
+          },
+          {
+            "id": 152032512983,
+            "name": "legacy",
+            "status": "in_progress",
+            "runner_assigned": true,
+            "steps": [
+              "Run uv run --no-sync python -m pytest tests -q --cov=mnemion --cov-config=deploy/legacy.coveragerc --cov-report=term-missing"
+            ]
+          },
+          {
+            "id": 152032513002,
+            "name": "supervision (macos-26)",
+            "status": "queued",
+            "runner_assigned": false,
+            "steps": []
+          },
+          {
+            "id": 152032513030,
+            "name": "container (ubuntu-22.04-arm)",
+            "status": "in_progress",
+            "runner_assigned": true,
+            "steps": [
+              "Build the actual deployment image with its documentation"
+            ]
+          },
+          {
+            "id": 152032513113,
+            "name": "dependency-audit",
+            "status": "in_progress",
+            "runner_assigned": true,
+            "steps": []
+          },
+          {
+            "id": 152032513125,
+            "name": "supervision (macos-15-intel)",
+            "status": "in_progress",
+            "runner_assigned": true,
+            "steps": [
+              "Set up job"
+            ]
+          },
+          {
+            "id": 152032513128,
+            "name": "container (ubuntu-22.04)",
+            "status": "in_progress",
+            "runner_assigned": true,
+            "steps": [
+              "Build the actual deployment image with its documentation"
+            ]
+          },
+          {
+            "id": 152032513195,
+            "name": "service (3.14)",
+            "status": "in_progress",
+            "runner_assigned": true,
+            "steps": [
+              "Initialize containers"
+            ]
+          },
+          {
+            "id": 152032513264,
+            "name": "service (3.12)",
+            "status": "in_progress",
+            "runner_assigned": true,
+            "steps": [
+              "Initialize containers"
+            ]
+          },
+          {
+            "id": 152032513316,
+            "name": "service (3.13)",
+            "status": "in_progress",
+            "runner_assigned": true,
+            "steps": [
+              "Initialize containers"
+            ]
+          }
+        ]
+      },
+      "failed_jobs": []
+    },
+    {
       "id": 49389876437,
       "attempt": 1,
       "workflow": "database-cache.yml",
@@ -81,12 +187,6 @@
       "updated_at": "2026-12-14T21:07:30Z",
       "url": "https://github.com/Perseusxrltd/mnemion/actions/runs/49389876437",
       "job_details_schema": 2,
-      "job_progress": {
-        "total": 8,
-        "completed": 8,
-        "succeeded": 6,
-        "active": []
-      },
       "failed_jobs": [
         {
           "name": "database / Database / macos / arm64",
@@ -96,7 +196,13 @@
           "steps_reported": 0,
           "steps": []
         }
-      ]
+      ],
+      "job_progress": {
+        "total": 8,
+        "completed": 8,
+        "succeeded": 6,
+        "active": []
+      }
     },
     {
       "id": 49314218879,
@@ -110,5 +216,5 @@
       "url": "https://github.com/Perseusxrltd/mnemion/actions/runs/49314218879"
     }
   ],
-  "observed_at": "2026-12-14T21:08:10+00:00"
+  "observed_at": "2026-12-14T21:22:16+00:00"
 }
