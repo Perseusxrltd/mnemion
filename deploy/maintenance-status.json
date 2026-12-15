@@ -81,12 +81,6 @@
       "updated_at": "2026-12-14T22:00:04Z",
       "url": "https://github.com/Perseusxrltd/mnemion/actions/runs/49396842386",
       "job_details_schema": 2,
-      "job_progress": {
-        "total": 12,
-        "completed": 12,
-        "succeeded": 11,
-        "active": []
-      },
       "failed_jobs": [
         {
           "name": "supervision (macos-26)",
@@ -96,7 +90,13 @@
           "steps_reported": 0,
           "steps": []
         }
-      ]
+      ],
+      "job_progress": {
+        "total": 12,
+        "completed": 12,
+        "succeeded": 11,
+        "active": []
+      }
     },
     {
       "id": 49389876437,
@@ -127,16 +127,16 @@
       }
     },
     {
-      "id": 49314218879,
+      "id": 49562415393,
       "attempt": 1,
       "workflow": "website-release.yml",
       "branch": "main",
-      "source_commit": "937a283fbe779db9a383f8f4cc971ae0fbf3f962",
+      "source_commit": "71aa4285e80c4d40eae9fadf80c2f522f28718bc",
       "status": "completed",
       "conclusion": "success",
-      "updated_at": "2026-12-14T14:52:21Z",
-      "url": "https://github.com/Perseusxrltd/mnemion/actions/runs/49314218879"
+      "updated_at": "2026-12-15T14:24:44Z",
+      "url": "https://github.com/Perseusxrltd/mnemion/actions/runs/49562415393"
     }
   ],
-  "observed_at": "2026-12-14T22:00:33+00:00"
+  "observed_at": "2026-12-15T14:25:24+00:00"
 }
