@@ -18,7 +18,7 @@
     {
       "number": 47,
       "title": "Field report (4.46.40): multi-agent usage audit \u2014 slow/hanging search, suspended connector scope, noisy activity log, unusable vault over MCP, and features left unused",
-      "updated_at": "2026-10-29T15:46:03Z",
+      "updated_at": "2026-12-16T13:33:58Z",
       "url": "https://github.com/Perseusxrltd/mnemion/issues/47",
       "labels": []
     },
@@ -138,5 +138,5 @@
       "url": "https://github.com/Perseusxrltd/mnemion/actions/runs/49757011406"
     }
   ],
-  "observed_at": "2026-12-16T08:49:35+00:00"
+  "observed_at": "2026-12-16T13:34:29+00:00"
 }
