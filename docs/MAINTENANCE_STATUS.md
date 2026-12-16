@@ -1,6 +1,6 @@
 # Automated maintenance status
 
-Observed: 2026-12-16T13:34:29+00:00. Updated by repository events and the scheduled status workflow.
+Observed: 2026-12-16T15:39:46+00:00. Updated by repository events and the scheduled status workflow.
 
 Published release: [v4.46.65](https://github.com/Perseusxrltd/mnemion/releases/tag/v4.46.65). [Release evidence](RELEASE_STATUS.md) · [Full requirements](PRODUCT_REQUIREMENTS.md).
 
@@ -24,10 +24,11 @@ This inventory reports GitHub state; issue closure does not prove that an entire
 | Workflow | Branch | State | Evidence |
 | --- | --- | --- | --- |
 | ci\.yml | codex/mnemion-review-20261214 | failure | [Run 49396842386](https://github.com/Perseusxrltd/mnemion/actions/runs/49396842386) |
-| database-cache\.yml | main | failure | [Run 49682571557](https://github.com/Perseusxrltd/mnemion/actions/runs/49682571557) |
+| database-cache\.yml | main | failure | [Run 49831969824](https://github.com/Perseusxrltd/mnemion/actions/runs/49831969824) |
 | website-release\.yml | main | success | [Run 49757011406](https://github.com/Perseusxrltd/mnemion/actions/runs/49757011406) |
 
 ## Unsuccessful jobs
 
 - [Run 49396842386](https://github.com/Perseusxrltd/mnemion/actions/runs/49396842386): supervision \(macos-26\) (cancelled). No unsuccessful step was reported. No runner was assigned and no steps were reported.
-- [Run 49682571557](https://github.com/Perseusxrltd/mnemion/actions/runs/49682571557): database / Database / macos / arm64 (cancelled). No unsuccessful step was reported. No runner was assigned and no steps were reported.
+- [Run 49831969824](https://github.com/Perseusxrltd/mnemion/actions/runs/49831969824): database / Database / macos / arm64 (cancelled). No unsuccessful step was reported. No runner was assigned and no steps were reported.
+- [Run 49831969824](https://github.com/Perseusxrltd/mnemion/actions/runs/49831969824): database / Database / macos / x64 (cancelled). No unsuccessful step was reported. No runner was assigned and no steps were reported.
