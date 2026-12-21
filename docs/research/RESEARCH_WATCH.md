@@ -1,6 +1,6 @@
 # Scientific papers and memory-tool watch
 
-Automatically checked **2026-12-15T03:34:01+00:00**. These are public metadata
+Automatically checked **2026-12-21T16:50:48+00:00**. These are public metadata
 candidates, not reviewed recommendations, benchmark results or Mnemion features.
 No model calls, purchases, account creation or dependency upgrades occur.
 
@@ -13,17 +13,29 @@ research interpretation, Jev assessment and required adoption measurements.
 
 | Source | Latest fetch | Last successful fetch | Retained candidates |
 | --- | --- | --- | --- |
-| arXiv agent-memory papers | OK | 2026-12-15T03:34:01+00:00 | 50 |
-| Crossref recent memory research | OK | 2026-12-15T03:34:01+00:00 | 5 |
-| MemPalace/mempalace | OK | 2026-12-15T03:34:01+00:00 | 6 |
-| mem0ai/mem0 | OK | 2026-12-15T03:34:01+00:00 | 5 |
-| vectorize-io/hindsight | HTTP 301 | 2026-11-30T20:12:27+00:00 | 11 |
-| getzep/graphiti | OK | 2026-12-15T03:34:01+00:00 | 10 |
-| letta-ai/letta-code | OK | 2026-12-15T03:34:01+00:00 | 43 |
-| TypeSafe AI Jev model documentation | OK | 2026-12-15T03:34:01+00:00 | 2 |
+| arXiv agent-memory papers | OK | 2026-12-21T16:50:48+00:00 | 50 |
+| Crossref recent memory research | OK | 2026-12-21T16:50:48+00:00 | 5 |
+| MemPalace/mempalace | HTTP 403 | 2026-12-15T03:34:01+00:00 | 6 |
+| mem0ai/mem0 | HTTP 403 | 2026-12-15T03:34:01+00:00 | 5 |
+| vectorize-io/hindsight | HTTP 403 | 2026-11-30T20:12:27+00:00 | 11 |
+| getzep/graphiti | HTTP 403 | 2026-12-15T03:34:01+00:00 | 10 |
+| letta-ai/letta-code | HTTP 403 | 2026-12-15T03:34:01+00:00 | 43 |
+| TypeSafe AI Jev model documentation | OK | 2026-12-21T16:50:48+00:00 | 3 |
 
 ## arXiv agent-memory papers
 
+- [MemRetain: Combating Silent Forgetting in Long-Term Memory Construction via Variance-Prioritized Retention Replay](https://arxiv.org/abs/2612.30181) — 2026-12-18; paper; unreviewed.
+- [IMPRINT: Rethinking Retrieval for Long-Term Conversational Agent Memory](https://arxiv.org/abs/2612.30095) — 2026-12-18; paper; unreviewed.
+- [MemDirector: Instance-Conditioned Policy Routing for Adaptive Long-Term Memory Management](https://arxiv.org/abs/2612.29028) — 2026-12-17; paper; unreviewed.
+- [Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-Term Memory and Expressive Speech](https://arxiv.org/abs/2612.28911) — 2026-12-17; paper; unreviewed.
+- [Losing Track of Sources: Measuring and Preventing Revocation Errors in Agent Memory Systems](https://arxiv.org/abs/2612.28144) — 2026-12-17; paper; unreviewed.
+- [Dual-Stream Agentic Memory Construction and Evaluation for Long-Term Persona-Driven Conversational Systems](https://arxiv.org/abs/2612.06745) — 2026-12-04; paper; unreviewed.
+- [My Mom Is Not Your Mom: Measuring False Merges of Context-Dependent Reference in Agent Memory](https://arxiv.org/abs/2612.25673) — 2026-12-16; paper; unreviewed.
+- [Lossless Is Not a Benchmark Score: An Occurrence Contract and Storage Audit for Agent Memory](https://arxiv.org/abs/2612.25039) — 2026-12-15; paper; unreviewed.
+- [CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers](https://arxiv.org/abs/2612.24625) — 2026-12-15; paper; unreviewed.
+- [Build on Recall: Query-reusable Just-in-Time Construction for On-Device Agent Memory](https://arxiv.org/abs/2612.21580) — 2026-12-14; paper; unreviewed.
+- [Uproot: Black-Box Discovery of Re-Derivation Routes for Fact Forgetting in LLM Agent Memory](https://arxiv.org/abs/2612.21492) — 2026-12-14; paper; unreviewed.
+- [LangState: Evaluating What Multilingual Agent Memory Keeps After a Correction](https://arxiv.org/abs/2612.21429) — 2026-12-14; paper; unreviewed.
 - [Beyond Recall: A Fine-Grained Multimodal Benchmark for Agent Memory across Images, Videos, and Documents](https://arxiv.org/abs/2612.18117) — 2026-12-11; paper; unreviewed.
 - [MemCtrl: Do users have control over their agent's memory?](https://arxiv.org/abs/2612.16892) — 2026-12-10; paper; unreviewed.
 - [OPSDM: On-policy self-distillation for personalized agent memory via dual-perspective supervision](https://arxiv.org/abs/2612.14993) — 2026-12-09; paper; unreviewed.
@@ -62,18 +74,6 @@ research interpretation, Jev assessment and required adoption measurements.
 - [DISCERN: Preserve at Write, Resolve at Read for Persistent LLM-Agent Memory](https://arxiv.org/abs/2611.15729) — 2026-11-11; paper; unreviewed.
 - [BioMem: Agentic Memory for Biomedical LLM Agents](https://arxiv.org/abs/2611.13426) — 2026-11-10; paper; unreviewed.
 - [MIRIX-2\.0: Multi-Agent Memory System](https://arxiv.org/abs/2611.12068) — 2026-11-09; paper; unreviewed.
-- [Correct Answers from Insufficient Histories: A Controlled Study of Agent Memory Evaluation](https://arxiv.org/abs/2611.11840) — 2026-11-09; paper; unreviewed.
-- [MemoryDojo: Benchmarking Poisoning Through LLM Agent Memory](https://arxiv.org/abs/2611.09721) — 2026-11-06; paper; unreviewed.
-- [TimeOmni-Live: Continuous & Live Time Series Understanding with Long-Term Memory](https://arxiv.org/abs/2611.09502) — 2026-11-06; paper; unreviewed.
-- [HiMEM: Hippocampus-Inspired Memory Consolidation, Pruning, and Composition for Vision-Language-Action Models in 3D Scenes](https://arxiv.org/abs/2611.09355) — 2026-11-06; paper; unreviewed.
-- [Enhancing Local and Global Structure in Compressed AI Agent Memory](https://arxiv.org/abs/2611.08341) — 2026-11-05; paper; unreviewed.
-- [SUMONE: A Simple and Efficient Summarizer for Plug-and-Play Agent Memory](https://arxiv.org/abs/2611.06445) — 2026-11-04; paper; unreviewed.
-- [FlyHash for LLM Agent Memory: An Empirical Validation and a New Application](https://arxiv.org/abs/2611.05791) — 2026-11-04; paper; unreviewed.
-- [What Is This Memory Useful For? Measuring Task-Conditioned Utility in Long-Term Agent Memory](https://arxiv.org/abs/2611.03930) — 2026-11-02; paper; unreviewed.
-- [A State Change Is Local, Its Consequences Are Not: Dependency-Aware State Revision for Long-Term Agent Memory](https://arxiv.org/abs/2611.02912) — 2026-11-02; paper; unreviewed.
-- [Agent Memory as Rate-Limited Filtering: Explicit State Outlasts Long Context Beyond a Reader-Dependent Horizon](https://arxiv.org/abs/2611.02361) — 2026-11-02; paper; unreviewed.
-- [Delivered, Not Used: Evaluating Agent Memory at Its Point of Use](https://arxiv.org/abs/2611.01718) — 2026-11-01; paper; unreviewed.
-- [Who Schedules Agent Memory? A Sidecar Approach to Long-Horizon Tasks](https://arxiv.org/abs/2611.00779) — 2026-10-31; paper; unreviewed.
 
 ## Crossref recent memory research
 
@@ -177,3 +177,4 @@ research interpretation, Jev assessment and required adoption measurements.
 
 - [jev-1\.13\.0 mentioned in model documentation](https://docs.typesafe.ai/models) — Date not stated by this inventory; model documentation; unreviewed.
 - [jev-1\.14\.0 mentioned in model documentation](https://docs.typesafe.ai/models) — Date not stated by this inventory; model documentation; unreviewed.
+- [jev-1\.16\.0 mentioned in model documentation](https://docs.typesafe.ai/models) — Date not stated by this inventory; model documentation; unreviewed.
