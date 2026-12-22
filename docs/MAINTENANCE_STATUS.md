@@ -1,6 +1,6 @@
 # Automated maintenance status
 
-Observed: 2026-12-22T11:51:56+00:00. Updated by repository events and the scheduled status workflow.
+Observed: 2026-12-22T14:36:32+00:00. Updated by repository events and the scheduled status workflow.
 
 Published release: [v4.46.65](https://github.com/Perseusxrltd/mnemion/releases/tag/v4.46.65). [Release evidence](RELEASE_STATUS.md) · [Full requirements](PRODUCT_REQUIREMENTS.md).
 
@@ -25,7 +25,7 @@ This inventory reports GitHub state; issue closure does not prove that an entire
 | --- | --- | --- | --- |
 | ci\.yml | codex/mnemion-review-20261214 | failure | [Run 49396842386](https://github.com/Perseusxrltd/mnemion/actions/runs/49396842386) |
 | database-cache\.yml | main | failure | [Run 51047291443](https://github.com/Perseusxrltd/mnemion/actions/runs/51047291443) |
-| website-release\.yml | main | success | [Run 50940220784](https://github.com/Perseusxrltd/mnemion/actions/runs/50940220784) |
+| website-release\.yml | main | success | [Run 51083987406](https://github.com/Perseusxrltd/mnemion/actions/runs/51083987406) |
 
 ## Unsuccessful jobs
 
