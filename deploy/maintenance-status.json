@@ -109,12 +109,6 @@
       "updated_at": "2026-12-23T11:43:35Z",
       "url": "https://github.com/Perseusxrltd/mnemion/actions/runs/51320887053",
       "job_details_schema": 2,
-      "job_progress": {
-        "total": 8,
-        "completed": 8,
-        "succeeded": 5,
-        "active": []
-      },
       "failed_jobs": [
         {
           "name": "database / Database / macos / arm64",
@@ -132,19 +126,25 @@
           "steps_reported": 0,
           "steps": []
         }
-      ]
+      ],
+      "job_progress": {
+        "total": 8,
+        "completed": 8,
+        "succeeded": 5,
+        "active": []
+      }
     },
     {
-      "id": 51266459550,
+      "id": 51354030899,
       "attempt": 1,
       "workflow": "website-release.yml",
       "branch": "main",
-      "source_commit": "97a5f9b4a421e1426f9d851f45d226f4838f4db4",
+      "source_commit": "a0f77e3d18ea21dc6ab304d7ffa21d321b68c883",
       "status": "completed",
       "conclusion": "success",
-      "updated_at": "2026-12-23T06:30:54Z",
-      "url": "https://github.com/Perseusxrltd/mnemion/actions/runs/51266459550"
+      "updated_at": "2026-12-23T14:18:30Z",
+      "url": "https://github.com/Perseusxrltd/mnemion/actions/runs/51354030899"
     }
   ],
-  "observed_at": "2026-12-23T11:44:16+00:00"
+  "observed_at": "2026-12-23T14:19:33+00:00"
 }
