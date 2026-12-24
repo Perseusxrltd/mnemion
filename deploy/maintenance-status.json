@@ -71,34 +71,6 @@
   ],
   "runs": [
     {
-      "id": 49396842386,
-      "attempt": 1,
-      "workflow": "ci.yml",
-      "branch": "codex/mnemion-review-20261214",
-      "source_commit": "d24bfaea6041426bfbc20d8746808da81fb96fbd",
-      "status": "completed",
-      "conclusion": "failure",
-      "updated_at": "2026-12-14T22:00:04Z",
-      "url": "https://github.com/Perseusxrltd/mnemion/actions/runs/49396842386",
-      "job_details_schema": 2,
-      "failed_jobs": [
-        {
-          "name": "supervision (macos-26)",
-          "id": 152035820573,
-          "conclusion": "cancelled",
-          "runner_assigned": false,
-          "steps_reported": 0,
-          "steps": []
-        }
-      ],
-      "job_progress": {
-        "total": 12,
-        "completed": 12,
-        "succeeded": 11,
-        "active": []
-      }
-    },
-    {
       "id": 51575399241,
       "attempt": 1,
       "workflow": "database-cache.yml",
@@ -109,12 +81,6 @@
       "updated_at": "2026-12-24T11:43:45Z",
       "url": "https://github.com/Perseusxrltd/mnemion/actions/runs/51575399241",
       "job_details_schema": 2,
-      "job_progress": {
-        "total": 8,
-        "completed": 8,
-        "succeeded": 5,
-        "active": []
-      },
       "failed_jobs": [
         {
           "name": "database / Database / macos / arm64",
@@ -132,19 +98,25 @@
           "steps_reported": 0,
           "steps": []
         }
-      ]
+      ],
+      "job_progress": {
+        "total": 8,
+        "completed": 8,
+        "succeeded": 5,
+        "active": []
+      }
     },
     {
-      "id": 51528763966,
+      "id": 51603685849,
       "attempt": 1,
       "workflow": "website-release.yml",
       "branch": "main",
-      "source_commit": "6ee746f0a3136e2246dd9c8965eee12719ed4755",
+      "source_commit": "96b757f8fbbe49b1cfea2cbc373ca617740a6fdc",
       "status": "completed",
       "conclusion": "success",
-      "updated_at": "2026-12-24T06:41:23Z",
-      "url": "https://github.com/Perseusxrltd/mnemion/actions/runs/51528763966"
+      "updated_at": "2026-12-24T14:22:24Z",
+      "url": "https://github.com/Perseusxrltd/mnemion/actions/runs/51603685849"
     }
   ],
-  "observed_at": "2026-12-24T11:44:16+00:00"
+  "observed_at": "2026-12-24T14:23:07+00:00"
 }
