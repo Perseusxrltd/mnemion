@@ -99,20 +99,26 @@
       }
     },
     {
-      "id": 51320887053,
+      "id": 51575399241,
       "attempt": 1,
       "workflow": "database-cache.yml",
       "branch": "main",
-      "source_commit": "ae023a4b2ee1db5313dddf478c78e53989fe9d89",
+      "source_commit": "6958ad1ec53b433dbf2fda778ae2235982d75bd9",
       "status": "completed",
       "conclusion": "failure",
-      "updated_at": "2026-12-23T11:43:35Z",
-      "url": "https://github.com/Perseusxrltd/mnemion/actions/runs/51320887053",
+      "updated_at": "2026-12-24T11:43:45Z",
+      "url": "https://github.com/Perseusxrltd/mnemion/actions/runs/51575399241",
       "job_details_schema": 2,
+      "job_progress": {
+        "total": 8,
+        "completed": 8,
+        "succeeded": 5,
+        "active": []
+      },
       "failed_jobs": [
         {
           "name": "database / Database / macos / arm64",
-          "id": 158543937093,
+          "id": 159404387561,
           "conclusion": "cancelled",
           "runner_assigned": false,
           "steps_reported": 0,
@@ -120,19 +126,13 @@
         },
         {
           "name": "database / Database / macos / x64",
-          "id": 158543937148,
+          "id": 159404387654,
           "conclusion": "cancelled",
           "runner_assigned": false,
           "steps_reported": 0,
           "steps": []
         }
-      ],
-      "job_progress": {
-        "total": 8,
-        "completed": 8,
-        "succeeded": 5,
-        "active": []
-      }
+      ]
     },
     {
       "id": 51528763966,
@@ -146,5 +146,5 @@
       "url": "https://github.com/Perseusxrltd/mnemion/actions/runs/51528763966"
     }
   ],
-  "observed_at": "2026-12-24T06:41:59+00:00"
+  "observed_at": "2026-12-24T11:44:16+00:00"
 }
