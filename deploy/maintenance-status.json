@@ -107,16 +107,16 @@
       }
     },
     {
-      "id": 51955881086,
+      "id": 52017624406,
       "attempt": 1,
       "workflow": "website-release.yml",
       "branch": "main",
-      "source_commit": "d29e0f159db4ca57f872e1d2ce2105951421ead9",
+      "source_commit": "4f2f5964e5e07c9c26365412d772d25537f5277c",
       "status": "completed",
       "conclusion": "success",
-      "updated_at": "2026-12-26T13:41:43Z",
-      "url": "https://github.com/Perseusxrltd/mnemion/actions/runs/51955881086"
+      "updated_at": "2026-12-26T22:23:47Z",
+      "url": "https://github.com/Perseusxrltd/mnemion/actions/runs/52017624406"
     }
   ],
-  "observed_at": "2026-12-26T13:42:17+00:00"
+  "observed_at": "2026-12-26T22:24:26+00:00"
 }
