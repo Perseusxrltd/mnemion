@@ -1,6 +1,6 @@
 # Scientific papers and memory-tool watch
 
-Automatically checked **2026-12-21T16:50:48+00:00**. These are public metadata
+Automatically checked **2026-12-28T17:44:03+00:00**. These are public metadata
 candidates, not reviewed recommendations, benchmark results or Mnemion features.
 No model calls, purchases, account creation or dependency upgrades occur.
 
@@ -13,22 +13,36 @@ research interpretation, Jev assessment and required adoption measurements.
 
 | Source | Latest fetch | Last successful fetch | Retained candidates |
 | --- | --- | --- | --- |
-| arXiv agent-memory papers | OK | 2026-12-21T16:50:48+00:00 | 50 |
-| Crossref recent memory research | OK | 2026-12-21T16:50:48+00:00 | 5 |
-| MemPalace/mempalace | HTTP 403 | 2026-12-15T03:34:01+00:00 | 6 |
-| mem0ai/mem0 | HTTP 403 | 2026-12-15T03:34:01+00:00 | 5 |
-| vectorize-io/hindsight | HTTP 403 | 2026-11-30T20:12:27+00:00 | 11 |
-| getzep/graphiti | HTTP 403 | 2026-12-15T03:34:01+00:00 | 10 |
-| letta-ai/letta-code | HTTP 403 | 2026-12-15T03:34:01+00:00 | 43 |
-| TypeSafe AI Jev model documentation | OK | 2026-12-21T16:50:48+00:00 | 3 |
+| arXiv agent-memory papers | OK | 2026-12-28T17:44:03+00:00 | 50 |
+| Crossref recent memory research | OK | 2026-12-28T17:44:03+00:00 | 5 |
+| MemPalace/mempalace | OK | 2026-12-28T17:44:03+00:00 | 7 |
+| mem0ai/mem0 | OK | 2026-12-28T17:44:03+00:00 | 5 |
+| vectorize-io/hindsight | HTTP 301 | 2026-11-30T20:12:27+00:00 | 11 |
+| getzep/graphiti | OK | 2026-12-28T17:44:03+00:00 | 12 |
+| letta-ai/letta-code | OK | 2026-12-28T17:44:03+00:00 | 48 |
+| TypeSafe AI Jev model documentation | OK | 2026-12-28T17:44:03+00:00 | 3 |
 
 ## arXiv agent-memory papers
 
+- [Decomposing the Residue of Deletion Requests in Agent Memory](https://arxiv.org/abs/2612.41075) — 2026-12-24; paper; unreviewed.
+- [Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory](https://arxiv.org/abs/2612.40629) — 2026-12-24; paper; unreviewed.
+- [Losing Track of Sources: Measuring and Preventing Revocation Errors in Agent Memory Systems](https://arxiv.org/abs/2612.28144) — 2026-12-17; paper; unreviewed.
+- [Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory](https://arxiv.org/abs/2612.40465) — 2026-12-24; paper; unreviewed.
+- [BeliefGraph: Query-Independent Conflict Detection and Resolution for Long-Term Agent Memory](https://arxiv.org/abs/2612.36217) — 2026-12-22; paper; unreviewed.
+- [When Useful Experience Fails Silently: Applicability Boundaries and Selective Adaptation of Agent Memory in Evolving Environments](https://arxiv.org/abs/2612.38409) — 2026-12-23; paper; unreviewed.
+- [Long-Term Memory as a Database Workload: Foundations, Systems, and Research Frontiers](https://arxiv.org/abs/2612.36815) — 2026-12-22; paper; unreviewed.
+- [TAGGRAPH v2: Hierarchical 5W Filtering for Auditable Agent Memory Retrieval](https://arxiv.org/abs/2612.36145) — 2026-12-22; paper; unreviewed.
+- [RepeatMem: Scope-Aware Retrieval for Scope-Complete Queries in Long-Horizon Agent Memory](https://arxiv.org/abs/2612.34253) — 2026-12-21; paper; unreviewed.
+- [Super-Mem: A Structure-Preserving Agent Memory Framework for Long-Term Large Language Model Agents](https://arxiv.org/abs/2612.34056) — 2026-12-21; paper; unreviewed.
+- [T-MEM: Version-Aware Evidence Retrieval for Long-Term LLM Agent Memory](https://arxiv.org/abs/2612.34037) — 2026-12-21; paper; unreviewed.
+- [Which Memories Are Worth Consolidating? Selective Memory Consolidation for Language Model Agents](https://arxiv.org/abs/2612.33999) — 2026-12-21; paper; unreviewed.
+- [Spiking Integrated Diffusion Distillation with Memory Consolidation Enhancement](https://arxiv.org/abs/2612.33929) — 2026-12-21; paper; unreviewed.
+- [QMemBench: Benchmarking Query-Conditioned Agent Memory for Personalized E-Commerce](https://arxiv.org/abs/2612.33267) — 2026-12-20; paper; unreviewed.
+- [AgentForgetBench: A Benchmark for Deletion Granularity in Agent Memory](https://arxiv.org/abs/2612.33038) — 2026-12-20; paper; unreviewed.
 - [MemRetain: Combating Silent Forgetting in Long-Term Memory Construction via Variance-Prioritized Retention Replay](https://arxiv.org/abs/2612.30181) — 2026-12-18; paper; unreviewed.
 - [IMPRINT: Rethinking Retrieval for Long-Term Conversational Agent Memory](https://arxiv.org/abs/2612.30095) — 2026-12-18; paper; unreviewed.
 - [MemDirector: Instance-Conditioned Policy Routing for Adaptive Long-Term Memory Management](https://arxiv.org/abs/2612.29028) — 2026-12-17; paper; unreviewed.
 - [Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-Term Memory and Expressive Speech](https://arxiv.org/abs/2612.28911) — 2026-12-17; paper; unreviewed.
-- [Losing Track of Sources: Measuring and Preventing Revocation Errors in Agent Memory Systems](https://arxiv.org/abs/2612.28144) — 2026-12-17; paper; unreviewed.
 - [Dual-Stream Agentic Memory Construction and Evaluation for Long-Term Persona-Driven Conversational Systems](https://arxiv.org/abs/2612.06745) — 2026-12-04; paper; unreviewed.
 - [My Mom Is Not Your Mom: Measuring False Merges of Context-Dependent Reference in Agent Memory](https://arxiv.org/abs/2612.25673) — 2026-12-16; paper; unreviewed.
 - [Lossless Is Not a Benchmark Score: An Occurrence Contract and Storage Audit for Agent Memory](https://arxiv.org/abs/2612.25039) — 2026-12-15; paper; unreviewed.
@@ -60,20 +74,6 @@ research interpretation, Jev assessment and required adoption measurements.
 - [MemFolder: Structure-Guided Memory Folding for Efficient Agent Memory Management](https://arxiv.org/abs/2611.26427) — 2026-11-19; paper; unreviewed.
 - [Resolution as Attention for Efficient Agent Memory Perception](https://arxiv.org/abs/2611.24422) — 2026-11-18; paper; unreviewed.
 - [Twists and Turns: A Graph-Based Benchmark and Framework for Long-Term Memory in Exploration Tasks](https://arxiv.org/abs/2611.06414) — 2026-11-04; paper; unreviewed.
-- [Multi-Agent Memory Inconsistency: Where Factual Conflicts Disappear in LLM Agents](https://arxiv.org/abs/2611.22245) — 2026-11-17; paper; unreviewed.
-- [Jetriever: Shifting Agent Memory Retrieval from Similarity to Utility](https://arxiv.org/abs/2611.21478) — 2026-11-16; paper; unreviewed.
-- [EvoDisco: Strategy Discovery for Evolving Agent Memory](https://arxiv.org/abs/2611.22102) — 2026-11-17; paper; unreviewed.
-- [KV-LTM: Persistent Per-Session KV Caches as Long-Term Memory for Personal Assistants](https://arxiv.org/abs/2611.21998) — 2026-11-16; paper; unreviewed.
-- [MemDoctor: Stage-wise Error Attribution and Repair for MLLM Agent Memory](https://arxiv.org/abs/2611.21019) — 2026-11-16; paper; unreviewed.
-- [Instant Weight-Space Consolidation for Long-Term Memory in LLMs](https://arxiv.org/abs/2611.20759) — 2026-11-16; paper; unreviewed.
-- [HEAMS: Holistic Evaluation of Agent Memory Systems](https://arxiv.org/abs/2611.20144) — 2026-11-15; paper; unreviewed.
-- [StaleBench: Isolating Stale Retrieval in Agent Memory, and Pricing the Fix](https://arxiv.org/abs/2611.19752) — 2026-11-15; paper; unreviewed.
-- [MIGRO: A Decoupled and Portable Long-Term Memory System for Language Models](https://arxiv.org/abs/2611.15315) — 2026-11-11; paper; unreviewed.
-- [Discovering Effective Agent Memory Designs through Program Evolution](https://arxiv.org/abs/2611.17068) — 2026-11-12; paper; unreviewed.
-- [Coding Agent Memory Post-Training II: Unlocking the Memory Potential of Pre-trained File Operations for Long-Horizon Tasks via On-Policy Distillation](https://arxiv.org/abs/2611.14009) — 2026-11-10; paper; unreviewed.
-- [DISCERN: Preserve at Write, Resolve at Read for Persistent LLM-Agent Memory](https://arxiv.org/abs/2611.15729) — 2026-11-11; paper; unreviewed.
-- [BioMem: Agentic Memory for Biomedical LLM Agents](https://arxiv.org/abs/2611.13426) — 2026-11-10; paper; unreviewed.
-- [MIRIX-2\.0: Multi-Agent Memory System](https://arxiv.org/abs/2611.12068) — 2026-11-09; paper; unreviewed.
 
 ## Crossref recent memory research
 
@@ -85,6 +85,7 @@ research interpretation, Jev assessment and required adoption measurements.
 
 ## MemPalace/mempalace
 
+- [v3\.12\.1 — new installs work again](https://github.com/MemPalace/mempalace/releases/tag/v3.12.1) — 2026-12-25; release; unreviewed.
 - [v3\.12\.0 — verbatim mining, recoverable writes](https://github.com/MemPalace/mempalace/releases/tag/v3.12.0) — 2026-11-12; release; unreviewed.
 - [v3\.11\.0 — audit, repair and opt-in EmbeddingGemma 2](https://github.com/MemPalace/mempalace/releases/tag/v3.11.0) — 2026-10-14; release; unreviewed.
 - [v3\.10\.0 — lighter ways in for agents](https://github.com/MemPalace/mempalace/releases/tag/v3.10.0) — 2026-09-16; release; unreviewed.
@@ -116,6 +117,8 @@ research interpretation, Jev assessment and required adoption measurements.
 
 ## getzep/graphiti
 
+- [mcp-v2\.0\.0 - Graphiti MCP Server 2\.0\.0 — Explicit graph groups and Graphiti Core 1\.0\.1](https://github.com/getzep/graphiti/releases/tag/mcp-v2.0.0) — 2026-12-27; release; unreviewed.
+- [v1\.0\.1 - Graphiti 1\.0 Release](https://github.com/getzep/graphiti/releases/tag/v1.0.1) — 2026-12-17; release; unreviewed.
 - [v1\.0\.0rc1 - Graphiti 1\.0 prerelease](https://github.com/getzep/graphiti/releases/tag/v1.0.0rc1) — 2026-12-09; preview release; unreviewed.
 - [mcp-v1\.1\.5 - Group isolation for MCP tools](https://github.com/getzep/graphiti/releases/tag/mcp-v1.1.5) — 2026-11-24; release; unreviewed.
 - [v0\.32\.1 - Relate driver, concurrent ingestion, group isolation, and Kuzu removal](https://github.com/getzep/graphiti/releases/tag/v0.32.1) — 2026-11-24; release; unreviewed.
@@ -129,6 +132,11 @@ research interpretation, Jev assessment and required adoption measurements.
 
 ## letta-ai/letta-code
 
+- [Release v0\.34\.127](https://github.com/letta-ai/letta-code/releases/tag/v0.34.127) — 2026-12-28; release; unreviewed.
+- [Release v0\.34\.126](https://github.com/letta-ai/letta-code/releases/tag/v0.34.126) — 2026-12-28; release; unreviewed.
+- [Release v0\.34\.125](https://github.com/letta-ai/letta-code/releases/tag/v0.34.125) — 2026-12-27; release; unreviewed.
+- [Release v0\.34\.124](https://github.com/letta-ai/letta-code/releases/tag/v0.34.124) — 2026-12-26; release; unreviewed.
+- [Release v0\.34\.123](https://github.com/letta-ai/letta-code/releases/tag/v0.34.123) — 2026-12-26; release; unreviewed.
 - [Release v0\.34\.100](https://github.com/letta-ai/letta-code/releases/tag/v0.34.100) — 2026-12-15; release; unreviewed.
 - [Release v0\.34\.99](https://github.com/letta-ai/letta-code/releases/tag/v0.34.99) — 2026-12-14; release; unreviewed.
 - [Release v0\.34\.98](https://github.com/letta-ai/letta-code/releases/tag/v0.34.98) — 2026-12-08; release; unreviewed.
